@@ -27,7 +27,7 @@ jobs:
 
     services:
       postgres:
-        image: pgvector/pgvector:${{ matrix.postgres }}
+        image: pgvector/pgvector:0.8.7-${{ matrix.postgres }}
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: postgres_admin_pass
