@@ -23,6 +23,13 @@ docker compose -p adk-memshield run --rm test pytest -v
 
 `docker compose` applies `sql/01_schema.sql` (production) and `sql/02_benchmark_baseline.sql` (benchmark-only, no RLS) on first start. Schema changes require recreating this project's volume: `docker compose -p adk-memshield down -v`.
 
+## Picking an issue
+
+- You don't need to be assigned. Pick an open issue, say in a comment that you're on it, and start.
+- If someone already has an open pull request for that issue, talk to them in the issue before starting your own.
+- Take one issue at a time and finish it before picking the next.
+- New here? Start with an issue labelled `good first issue`, and get the tests passing locally first (see Development setup).
+
 ## Guidelines
 
 - **RLS policy changes** in `sql/01_schema.sql` need a test in `tests/test_rls_isolation.py` that fails without the change. Cover `SELECT`, `INSERT`, `UPDATE` and `DELETE` where relevant.
@@ -35,6 +42,24 @@ docker compose -p adk-memshield run --rm test pytest -v
 
 Run `pytest -v` and the benchmark before opening a PR, and describe the threat or behaviour the change addresses.
 
+## Using AI tools
+
+AI coding tools are allowed. You're responsible for everything you submit:
+
+- Understand every line of your change and be ready to explain it in review. A pull request you can't explain may be closed.
+- Run the tests yourself and paste real output. Never paste benchmark or evaluation numbers you didn't produce.
+- Don't list an AI tool as a commit author or co-author (no `Co-Authored-By` trailers for tools).
+- Write your own issue comments, pull request descriptions and replies to review. Review is a conversation with you, so it should be in your words.
+
+## Reviews
+
+- Expect a first response on issues and pull requests within 3 working days. If it's been longer, a short comment on the pull request is the right nudge.
+- Keep discussion in issues and pull requests so others can follow along. Please don't send private messages unless you've been asked to.
+
 ## Reporting security issues
 
 Please do not open public issues for vulnerabilities. See [SECURITY.md](SECURITY.md).
+
+## Code of conduct
+
+Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). To report a problem, see its Reporting section.

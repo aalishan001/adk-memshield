@@ -13,6 +13,7 @@
 ## Verification
 
 - [ ] `pytest -v` passes
+- [ ] I can explain every line of this change, including any parts written with AI tools
 - [ ] New or changed RLS behaviour has a test that fails without this change
 - [ ] Benchmark re-run if retrieval behaviour changed (output pasted below)
 

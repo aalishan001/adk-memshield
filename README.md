@@ -480,6 +480,10 @@ Raw outputs of every number in this README are under [`benchmarks/runs/`](https:
 - The iterative-scan limit for tenants that own almost nothing (0.2.2) was also found and measured by [Sunnatulla](https://dev.to/sunnatulla_dev): `relaxed_order` alone left about half of the one-row tenants empty at 200k rows, and a B-tree on the user key fixed it.
 - The pooled-connection hygiene tests were prompted by a reader question.
 
+## Contributing
+
+Setup, the AI-tools policy and how reviews work are in [CONTRIBUTING.md](https://github.com/aalishan001/adk-memshield/blob/main/CONTRIBUTING.md). Everyone taking part follows the [Code of Conduct](https://github.com/aalishan001/adk-memshield/blob/main/CODE_OF_CONDUCT.md).
+
 ## License
 
 Apache License 2.0. See [`LICENSE`](https://github.com/aalishan001/adk-memshield/blob/main/LICENSE).
